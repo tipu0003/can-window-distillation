@@ -1,0 +1,38 @@
+[
+  {
+    "file": "decimal_DoS.csv",
+    "git_blob_sha1": "4a3382de6f8d1a3c5aaeea800726ddda387d918c",
+    "url": "https://raw.githubusercontent.com/sali446/CICIoV2024/main/decimal_DoS.csv",
+    "sha256": "84b45003b8ab75273e0a1dcb05de6a351a2ded4be1bd1127017a4b4624b4f1c8"
+  },
+  {
+    "file": "decimal_benign.csv",
+    "git_blob_sha1": "981cbc57c6598868fafc9206dd33cf9068376e0c",
+    "url": "https://raw.githubusercontent.com/sali446/CICIoV2024/main/decimal_benign.csv.zip",
+    "sha256": "b6d77f20dfb0a1a08717f02b3773568a6035332bc430c9a92f18407dc2893755"
+  },
+  {
+    "file": "decimal_spoofing-GAS.csv",
+    "git_blob_sha1": "e5c75b5764a67d064f7fb4d6563f04e6df73d2a2",
+    "url": "https://raw.githubusercontent.com/sali446/CICIoV2024/main/decimal_spoofing-GAS.csv",
+    "sha256": "70631989df540d8699842b025a6a017578d6ef0e04416d5d417948f41d14ed90"
+  },
+  {
+    "file": "decimal_spoofing-RPM.csv",
+    "git_blob_sha1": "19c7c23502c9070a9406a6e60661d2e5f81da9c4",
+    "url": "https://raw.githubusercontent.com/sali446/CICIoV2024/main/decimal_spoofing-RPM.csv",
+    "sha256": "a9898d6c74236a22dcb57bbcf2fe0e4937ba31061c9508d85e75f0485cd41019"
+  },
+  {
+    "file": "decimal_spoofing-SPEED.csv",
+    "git_blob_sha1": "1341e2eb9488dbaa3bc9e03b4aeb9cccf3e736bd",
+    "url": "https://raw.githubusercontent.com/sali446/CICIoV2024/main/decimal_spoofing-SPEED.csv",
+    "sha256": "40812845fd3abae2471c5a87deb84f3cb7cfc014696f4e90b6f48089fc5327bc"
+  },
+  {
+    "file": "decimal_spoofing-STEERING_WHEEL.csv",
+    "git_blob_sha1": "5490e063904f5f08c5a31a0af60aa8503d0017d2",
+    "url": "https://raw.githubusercontent.com/sali446/CICIoV2024/main/decimal_spoofing-STEERING_WHEEL.csv",
+    "sha256": "9f7db973ee9a0ad2c38e48b9db7ba1c8e0b7aeb269c87e10f4894cee39fbd5e7"
+  }
+]
