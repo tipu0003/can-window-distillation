@@ -1,0 +1,104 @@
+{
+  "domain": "can",
+  "length": 64,
+  "features": [
+    "ID",
+    "DATA_0",
+    "DATA_1",
+    "DATA_2",
+    "DATA_3",
+    "DATA_4",
+    "DATA_5",
+    "DATA_6",
+    "DATA_7"
+  ],
+  "source_index": [
+    "decimal_benign.csv",
+    "decimal_DoS.csv",
+    "decimal_spoofing-GAS.csv",
+    "decimal_spoofing-RPM.csv",
+    "decimal_spoofing-SPEED.csv",
+    "decimal_spoofing-STEERING_WHEEL.csv"
+  ],
+  "files": {
+    "decimal_benign.csv": {
+      "rows": 1223737,
+      "sha256": "b6d77f20dfb0a1a08717f02b3773568a6035332bc430c9a92f18407dc2893755"
+    },
+    "decimal_DoS.csv": {
+      "rows": 74663,
+      "sha256": "84b45003b8ab75273e0a1dcb05de6a351a2ded4be1bd1127017a4b4624b4f1c8"
+    },
+    "decimal_spoofing-GAS.csv": {
+      "rows": 9991,
+      "sha256": "70631989df540d8699842b025a6a017578d6ef0e04416d5d417948f41d14ed90"
+    },
+    "decimal_spoofing-RPM.csv": {
+      "rows": 54900,
+      "sha256": "a9898d6c74236a22dcb57bbcf2fe0e4937ba31061c9508d85e75f0485cd41019"
+    },
+    "decimal_spoofing-SPEED.csv": {
+      "rows": 24951,
+      "sha256": "40812845fd3abae2471c5a87deb84f3cb7cfc014696f4e90b6f48089fc5327bc"
+    },
+    "decimal_spoofing-STEERING_WHEEL.csv": {
+      "rows": 19977,
+      "sha256": "9f7db973ee9a0ad2c38e48b9db7ba1c8e0b7aeb269c87e10f4894cee39fbd5e7"
+    }
+  },
+  "train_file": "decimal_benign.csv",
+  "meta_file": "decimal_benign.csv",
+  "cal_file": "decimal_benign.csv",
+  "benign_file": "decimal_benign.csv",
+  "counts": {
+    "train": 384,
+    "meta": 128,
+    "cal": 256,
+    "benign": 512
+  },
+  "scenario_counts": {
+    "DoS": 96,
+    "spoofing-GAS": 96,
+    "spoofing-RPM": 96,
+    "spoofing-SPEED": 96,
+    "spoofing-STEERING_WHEEL": 96
+  },
+  "fill": [
+    531.0,
+    28.0,
+    13.0,
+    16.0,
+    0.0,
+    15.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "median": [
+    531.0,
+    28.0,
+    13.0,
+    16.0,
+    0.0,
+    15.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "scale": [
+    577.0,
+    127.0,
+    128.0,
+    127.0,
+    127.0,
+    113.0,
+    74.0,
+    227.0,
+    144.0
+  ],
+  "mixes": [
+    1,
+    3,
+    6
+  ]
+}

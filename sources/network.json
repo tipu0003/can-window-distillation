@@ -1,0 +1,314 @@
+[
+  {
+    "name": "iot_Backdoor_Malware.pcap.csv",
+    "source": "CSV/CSV/Backdoor_Malware/Backdoor_Malware.pcap.csv",
+    "url": "https://huggingface.co/datasets/bencorn/CIC-IoT-2023/resolve/dac6afc7c1f6242202abf6059932e4c4d166e662/CSV/CSV/Backdoor_Malware/Backdoor_Malware.pcap.csv",
+    "bytes": 664577,
+    "requested_prefix_bytes": 4194304,
+    "sha256": "b076424c816ecf99f40d466f95a8ea4336c5077d4afdc05220fa26d528f4a06f"
+  },
+  {
+    "name": "iot_BenignTraffic.pcap.csv",
+    "source": "CSV/CSV/Benign_Final/BenignTraffic.pcap.csv",
+    "url": "https://huggingface.co/datasets/bencorn/CIC-IoT-2023/resolve/dac6afc7c1f6242202abf6059932e4c4d166e662/CSV/CSV/Benign_Final/BenignTraffic.pcap.csv",
+    "bytes": 33554331,
+    "requested_prefix_bytes": 33554432,
+    "sha256": "3b490a7d1bfab841db04da5d85c5be3cd876c4d468a7f2c15890a6e20d5536a9"
+  },
+  {
+    "name": "iot_BenignTraffic1.pcap.csv",
+    "source": "CSV/CSV/Benign_Final/BenignTraffic1.pcap.csv",
+    "url": "https://huggingface.co/datasets/bencorn/CIC-IoT-2023/resolve/dac6afc7c1f6242202abf6059932e4c4d166e662/CSV/CSV/Benign_Final/BenignTraffic1.pcap.csv",
+    "bytes": 33554319,
+    "requested_prefix_bytes": 33554432,
+    "sha256": "c837d26ed3b6f3435b01fa158b07ae39de0994a6b308e51b0e7ceae3510bad5e"
+  },
+  {
+    "name": "iot_BenignTraffic2.pcap.csv",
+    "source": "CSV/CSV/Benign_Final/BenignTraffic2.pcap.csv",
+    "url": "https://huggingface.co/datasets/bencorn/CIC-IoT-2023/resolve/dac6afc7c1f6242202abf6059932e4c4d166e662/CSV/CSV/Benign_Final/BenignTraffic2.pcap.csv",
+    "bytes": 33554344,
+    "requested_prefix_bytes": 33554432,
+    "sha256": "087aa95040267077a9c4b705d4caf886208fa36d651babbf8f2595e017724850"
+  },
+  {
+    "name": "iot_BenignTraffic3.pcap.csv",
+    "source": "CSV/CSV/Benign_Final/BenignTraffic3.pcap.csv",
+    "url": "https://huggingface.co/datasets/bencorn/CIC-IoT-2023/resolve/dac6afc7c1f6242202abf6059932e4c4d166e662/CSV/CSV/Benign_Final/BenignTraffic3.pcap.csv",
+    "bytes": 26851364,
+    "requested_prefix_bytes": 33554432,
+    "sha256": "861063adfc622eed3e3d84b17a2a9e19f89800a56ef575dc26fc0bd7e05a5d8e"
+  },
+  {
+    "name": "iot_BrowserHijacking.pcap.csv",
+    "source": "CSV/CSV/BrowserHijacking/BrowserHijacking.pcap.csv",
+    "url": "https://huggingface.co/datasets/bencorn/CIC-IoT-2023/resolve/dac6afc7c1f6242202abf6059932e4c4d166e662/CSV/CSV/BrowserHijacking/BrowserHijacking.pcap.csv",
+    "bytes": 1207500,
+    "requested_prefix_bytes": 4194304,
+    "sha256": "cb8ae8b62bfbb9594ca54a042d80ebfa194526279c1e7c60b3fc9d587264e40b"
+  },
+  {
+    "name": "iot_CommandInjection.pcap.csv",
+    "source": "CSV/CSV/CommandInjection/CommandInjection.pcap.csv",
+    "url": "https://huggingface.co/datasets/bencorn/CIC-IoT-2023/resolve/dac6afc7c1f6242202abf6059932e4c4d166e662/CSV/CSV/CommandInjection/CommandInjection.pcap.csv",
+    "bytes": 1107913,
+    "requested_prefix_bytes": 4194304,
+    "sha256": "8d2cacd92968707719bdc67fea854558e45f083fb315df6c52b637db18fd4aeb"
+  },
+  {
+    "name": "iot_DDoS-ACK_Fragmentation.pcap.csv",
+    "source": "CSV/CSV/DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation.pcap.csv",
+    "url": "https://huggingface.co/datasets/bencorn/CIC-IoT-2023/resolve/dac6afc7c1f6242202abf6059932e4c4d166e662/CSV/CSV/DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation.pcap.csv",
+    "bytes": 4194301,
+    "requested_prefix_bytes": 4194304,
+    "sha256": "5477731bf79fb38f4476e8f88ff5503827c5a7a4e53f63f7fc181e2cfb5eeec8"
+  },
+  {
+    "name": "iot_DDoS-HTTP_Flood-.pcap.csv",
+    "source": "CSV/CSV/DDoS-HTTP_Flood/DDoS-HTTP_Flood-.pcap.csv",
+    "url": "https://huggingface.co/datasets/bencorn/CIC-IoT-2023/resolve/dac6afc7c1f6242202abf6059932e4c4d166e662/CSV/CSV/DDoS-HTTP_Flood/DDoS-HTTP_Flood-.pcap.csv",
+    "bytes": 4194117,
+    "requested_prefix_bytes": 4194304,
+    "sha256": "458cea13093d9ee754a3ffb5bfe37140e635fe656619791c17b9fa22a1274758"
+  },
+  {
+    "name": "iot_DDoS-ICMP_Flood.pcap.csv",
+    "source": "CSV/CSV/DDoS-ICMP_Flood/DDoS-ICMP_Flood.pcap.csv",
+    "url": "https://huggingface.co/datasets/bencorn/CIC-IoT-2023/resolve/dac6afc7c1f6242202abf6059932e4c4d166e662/CSV/CSV/DDoS-ICMP_Flood/DDoS-ICMP_Flood.pcap.csv",
+    "bytes": 4194114,
+    "requested_prefix_bytes": 4194304,
+    "sha256": "743f7e5c25e8aa7814b3e91e0d349981cd5f183f3cea3015c3d325b81a366b6e"
+  },
+  {
+    "name": "iot_DDoS-ICMP_Fragmentation.pcap.csv",
+    "source": "CSV/CSV/DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation.pcap.csv",
+    "url": "https://huggingface.co/datasets/bencorn/CIC-IoT-2023/resolve/dac6afc7c1f6242202abf6059932e4c4d166e662/CSV/CSV/DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation.pcap.csv",
+    "bytes": 4194113,
+    "requested_prefix_bytes": 4194304,
+    "sha256": "60a07a871a957fc4923b6b8c7005ad1b1da5b41ed13bda09147074af0bad4591"
+  },
+  {
+    "name": "iot_DDoS-PSHACK_Flood.pcap.csv",
+    "source": "CSV/CSV/DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood.pcap.csv",
+    "url": "https://huggingface.co/datasets/bencorn/CIC-IoT-2023/resolve/dac6afc7c1f6242202abf6059932e4c4d166e662/CSV/CSV/DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood.pcap.csv",
+    "bytes": 4194281,
+    "requested_prefix_bytes": 4194304,
+    "sha256": "4dfa3db1461f8ed5990c17441da0b23a748ddd91bb2a7e59a7674171faf8ab09"
+  },
+  {
+    "name": "iot_DDoS-RSTFINFlood.pcap.csv",
+    "source": "CSV/CSV/DDoS-RSTFINFLOOD/DDoS-RSTFINFlood.pcap.csv",
+    "url": "https://huggingface.co/datasets/bencorn/CIC-IoT-2023/resolve/dac6afc7c1f6242202abf6059932e4c4d166e662/CSV/CSV/DDoS-RSTFINFLOOD/DDoS-RSTFINFlood.pcap.csv",
+    "bytes": 4194195,
+    "requested_prefix_bytes": 4194304,
+    "sha256": "b3a5a2dae6df906b21eb522faa9b75efbc645e8ef5d4238b16ae64b5a6bbb6a3"
+  },
+  {
+    "name": "iot_DDoS-SYN_Flood.pcap.csv",
+    "source": "CSV/CSV/DDoS-SYN_Flood/DDoS-SYN_Flood.pcap.csv",
+    "url": "https://huggingface.co/datasets/bencorn/CIC-IoT-2023/resolve/dac6afc7c1f6242202abf6059932e4c4d166e662/CSV/CSV/DDoS-SYN_Flood/DDoS-SYN_Flood.pcap.csv",
+    "bytes": 4194189,
+    "requested_prefix_bytes": 4194304,
+    "sha256": "dcdde13b702a9e61f62398e05a2a382e823499117535223dd860f7357319eb50"
+  },
+  {
+    "name": "iot_DDoS-SlowLoris.pcap.csv",
+    "source": "CSV/CSV/DDoS-SlowLoris/DDoS-SlowLoris.pcap.csv",
+    "url": "https://huggingface.co/datasets/bencorn/CIC-IoT-2023/resolve/dac6afc7c1f6242202abf6059932e4c4d166e662/CSV/CSV/DDoS-SlowLoris/DDoS-SlowLoris.pcap.csv",
+    "bytes": 4194212,
+    "requested_prefix_bytes": 4194304,
+    "sha256": "8cbb61a75d0d4b805f43e3291f4b2d45c7d639c646e6eeec2b179e91cc018fd7"
+  },
+  {
+    "name": "iot_DDoS-SynonymousIP_Flood.pcap.csv",
+    "source": "CSV/CSV/DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood.pcap.csv",
+    "url": "https://huggingface.co/datasets/bencorn/CIC-IoT-2023/resolve/dac6afc7c1f6242202abf6059932e4c4d166e662/CSV/CSV/DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood.pcap.csv",
+    "bytes": 4194227,
+    "requested_prefix_bytes": 4194304,
+    "sha256": "8f49fcbe16e6b440ec03f12b5ea7bd4233241df477018e6e17b14794a4a8c8d8"
+  },
+  {
+    "name": "iot_DDoS-TCP_Flood.pcap.csv",
+    "source": "CSV/CSV/DDoS-TCP_Flood/DDoS-TCP_Flood.pcap.csv",
+    "url": "https://huggingface.co/datasets/bencorn/CIC-IoT-2023/resolve/dac6afc7c1f6242202abf6059932e4c4d166e662/CSV/CSV/DDoS-TCP_Flood/DDoS-TCP_Flood.pcap.csv",
+    "bytes": 4194169,
+    "requested_prefix_bytes": 4194304,
+    "sha256": "d3e7f1fdc9f0c36383686eecc1229ba879262992279a1443aa0cfb8a9bab5dbc"
+  },
+  {
+    "name": "iot_DDoS-UDP_Flood.pcap.csv",
+    "source": "CSV/CSV/DDoS-UDP_Flood/DDoS-UDP_Flood.pcap.csv",
+    "url": "https://huggingface.co/datasets/bencorn/CIC-IoT-2023/resolve/dac6afc7c1f6242202abf6059932e4c4d166e662/CSV/CSV/DDoS-UDP_Flood/DDoS-UDP_Flood.pcap.csv",
+    "bytes": 4194131,
+    "requested_prefix_bytes": 4194304,
+    "sha256": "a59f52eca254255bb6b1d28b138da6b7d2b53d5fd8dc7fe9a74c6fd1ded3032f"
+  },
+  {
+    "name": "iot_DDoS-UDP_Fragmentation.pcap.csv",
+    "source": "CSV/CSV/DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation.pcap.csv",
+    "url": "https://huggingface.co/datasets/bencorn/CIC-IoT-2023/resolve/dac6afc7c1f6242202abf6059932e4c4d166e662/CSV/CSV/DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation.pcap.csv",
+    "bytes": 4194124,
+    "requested_prefix_bytes": 4194304,
+    "sha256": "ddd21c3ac170506f979b1da5dfe9d2636a8ce1edc229fe3c73303c6c4d1f7680"
+  },
+  {
+    "name": "iot_DNS_Spoofing.pcap.csv",
+    "source": "CSV/CSV/DNS_Spoofing/DNS_Spoofing.pcap.csv",
+    "url": "https://huggingface.co/datasets/bencorn/CIC-IoT-2023/resolve/dac6afc7c1f6242202abf6059932e4c4d166e662/CSV/CSV/DNS_Spoofing/DNS_Spoofing.pcap.csv",
+    "bytes": 4194241,
+    "requested_prefix_bytes": 4194304,
+    "sha256": "ea5fb7aafb638e9b0e5092e9bace1c72fb51b438346e3e0381f4ae62e5543343"
+  },
+  {
+    "name": "iot_DictionaryBruteForce.pcap.csv",
+    "source": "CSV/CSV/DictionaryBruteForce/DictionaryBruteForce.pcap.csv",
+    "url": "https://huggingface.co/datasets/bencorn/CIC-IoT-2023/resolve/dac6afc7c1f6242202abf6059932e4c4d166e662/CSV/CSV/DictionaryBruteForce/DictionaryBruteForce.pcap.csv",
+    "bytes": 2704325,
+    "requested_prefix_bytes": 4194304,
+    "sha256": "1e632abf212e3fc4c552a60d941a4d89e1db081e10152b857f719bfe38012ab2"
+  },
+  {
+    "name": "iot_DoS-HTTP_Flood.pcap.csv",
+    "source": "CSV/CSV/DoS-HTTP_Flood/DoS-HTTP_Flood.pcap.csv",
+    "url": "https://huggingface.co/datasets/bencorn/CIC-IoT-2023/resolve/dac6afc7c1f6242202abf6059932e4c4d166e662/CSV/CSV/DoS-HTTP_Flood/DoS-HTTP_Flood.pcap.csv",
+    "bytes": 4194234,
+    "requested_prefix_bytes": 4194304,
+    "sha256": "49fda81fad584f3ad1e61a0d33bf2f7bf1b77d07da73bb518e90d963f3b708c2"
+  },
+  {
+    "name": "iot_DoS-SYN_Flood.pcap.csv",
+    "source": "CSV/CSV/DoS-SYN_Flood/DoS-SYN_Flood.pcap.csv",
+    "url": "https://huggingface.co/datasets/bencorn/CIC-IoT-2023/resolve/dac6afc7c1f6242202abf6059932e4c4d166e662/CSV/CSV/DoS-SYN_Flood/DoS-SYN_Flood.pcap.csv",
+    "bytes": 4194304,
+    "requested_prefix_bytes": 4194304,
+    "sha256": "cedf60a98df0f1ea175bfa532ad1fad77bb33efd9ce9bb6a968187528347510a"
+  },
+  {
+    "name": "iot_DoS-TCP_Flood.pcap.csv",
+    "source": "CSV/CSV/DoS-TCP_Flood/DoS-TCP_Flood.pcap.csv",
+    "url": "https://huggingface.co/datasets/bencorn/CIC-IoT-2023/resolve/dac6afc7c1f6242202abf6059932e4c4d166e662/CSV/CSV/DoS-TCP_Flood/DoS-TCP_Flood.pcap.csv",
+    "bytes": 4194237,
+    "requested_prefix_bytes": 4194304,
+    "sha256": "5f6bd572fdbf244c8cde0ae34b4ca791eab923277c67cc0ba6e0c2f500e47bbf"
+  },
+  {
+    "name": "iot_DoS-UDP_Flood.pcap.csv",
+    "source": "CSV/CSV/DoS-UDP_Flood/DoS-UDP_Flood.pcap.csv",
+    "url": "https://huggingface.co/datasets/bencorn/CIC-IoT-2023/resolve/dac6afc7c1f6242202abf6059932e4c4d166e662/CSV/CSV/DoS-UDP_Flood/DoS-UDP_Flood.pcap.csv",
+    "bytes": 4194284,
+    "requested_prefix_bytes": 4194304,
+    "sha256": "73f162c71034bf7204e14e065ff80ce33adb846de6b696789115f928c6d0f051"
+  },
+  {
+    "name": "iot_MITM-ArpSpoofing.pcap.csv",
+    "source": "CSV/CSV/MITM-ArpSpoofing/MITM-ArpSpoofing.pcap.csv",
+    "url": "https://huggingface.co/datasets/bencorn/CIC-IoT-2023/resolve/dac6afc7c1f6242202abf6059932e4c4d166e662/CSV/CSV/MITM-ArpSpoofing/MITM-ArpSpoofing.pcap.csv",
+    "bytes": 4194177,
+    "requested_prefix_bytes": 4194304,
+    "sha256": "169895d8689f4b341afe4fc6c508526311052abbe3b2d6eeadfa096f12e5c58c"
+  },
+  {
+    "name": "iot_Mirai-greeth_flood.pcap.csv",
+    "source": "CSV/CSV/Mirai-greeth_flood/Mirai-greeth_flood.pcap.csv",
+    "url": "https://huggingface.co/datasets/bencorn/CIC-IoT-2023/resolve/dac6afc7c1f6242202abf6059932e4c4d166e662/CSV/CSV/Mirai-greeth_flood/Mirai-greeth_flood.pcap.csv",
+    "bytes": 4194133,
+    "requested_prefix_bytes": 4194304,
+    "sha256": "ae1de116ee43665cbc51af5d1308588631283c40f837631eac892fac8858f172"
+  },
+  {
+    "name": "iot_Mirai-greip_flood.pcap.csv",
+    "source": "CSV/CSV/Mirai-greip_flood/Mirai-greip_flood.pcap.csv",
+    "url": "https://huggingface.co/datasets/bencorn/CIC-IoT-2023/resolve/dac6afc7c1f6242202abf6059932e4c4d166e662/CSV/CSV/Mirai-greip_flood/Mirai-greip_flood.pcap.csv",
+    "bytes": 4194235,
+    "requested_prefix_bytes": 4194304,
+    "sha256": "14febf771c6c55930f6a95c0a5a1c950888c550cb4510e66bc34720128c5b80d"
+  },
+  {
+    "name": "iot_Mirai-udpplain.pcap.csv",
+    "source": "CSV/CSV/Mirai-udpplain/Mirai-udpplain.pcap.csv",
+    "url": "https://huggingface.co/datasets/bencorn/CIC-IoT-2023/resolve/dac6afc7c1f6242202abf6059932e4c4d166e662/CSV/CSV/Mirai-udpplain/Mirai-udpplain.pcap.csv",
+    "bytes": 4194295,
+    "requested_prefix_bytes": 4194304,
+    "sha256": "b53ccd6679a33e567e1bcbd81f2a692187122d3ae84229badb887faaeacab927"
+  },
+  {
+    "name": "iot_Recon-HostDiscovery.pcap.csv",
+    "source": "CSV/CSV/Recon-HostDiscovery/Recon-HostDiscovery.pcap.csv",
+    "url": "https://huggingface.co/datasets/bencorn/CIC-IoT-2023/resolve/dac6afc7c1f6242202abf6059932e4c4d166e662/CSV/CSV/Recon-HostDiscovery/Recon-HostDiscovery.pcap.csv",
+    "bytes": 4194236,
+    "requested_prefix_bytes": 4194304,
+    "sha256": "90c919a1a50d45dc4baf1ee0f9af935fb9b4295bd39d1331447be0c26b8e2bd1"
+  },
+  {
+    "name": "iot_Recon-OSScan.pcap.csv",
+    "source": "CSV/CSV/Recon-OSScan/Recon-OSScan.pcap.csv",
+    "url": "https://huggingface.co/datasets/bencorn/CIC-IoT-2023/resolve/dac6afc7c1f6242202abf6059932e4c4d166e662/CSV/CSV/Recon-OSScan/Recon-OSScan.pcap.csv",
+    "bytes": 4194171,
+    "requested_prefix_bytes": 4194304,
+    "sha256": "3c0002b2cb91f8b311edec8db9a89820a75eac6b57c92e4965d82e79d472f418"
+  },
+  {
+    "name": "iot_Recon-PingSweep.pcap.csv",
+    "source": "CSV/CSV/Recon-PingSweep/Recon-PingSweep.pcap.csv",
+    "url": "https://huggingface.co/datasets/bencorn/CIC-IoT-2023/resolve/dac6afc7c1f6242202abf6059932e4c4d166e662/CSV/CSV/Recon-PingSweep/Recon-PingSweep.pcap.csv",
+    "bytes": 466700,
+    "requested_prefix_bytes": 4194304,
+    "sha256": "e786539fdf48b954d76128facd82f064e82b9d11855fabee56ead7b8ae827f81"
+  },
+  {
+    "name": "iot_Recon-PortScan.pcap.csv",
+    "source": "CSV/CSV/Recon-PortScan/Recon-PortScan.pcap.csv",
+    "url": "https://huggingface.co/datasets/bencorn/CIC-IoT-2023/resolve/dac6afc7c1f6242202abf6059932e4c4d166e662/CSV/CSV/Recon-PortScan/Recon-PortScan.pcap.csv",
+    "bytes": 4194272,
+    "requested_prefix_bytes": 4194304,
+    "sha256": "29633a891e8bed55deb0ccc4bde21c3fd2bc7b1e3124fa0f5d07434529dcd75d"
+  },
+  {
+    "name": "iot_SqlInjection.pcap.csv",
+    "source": "CSV/CSV/SqlInjection/SqlInjection.pcap.csv",
+    "url": "https://huggingface.co/datasets/bencorn/CIC-IoT-2023/resolve/dac6afc7c1f6242202abf6059932e4c4d166e662/CSV/CSV/SqlInjection/SqlInjection.pcap.csv",
+    "bytes": 1087316,
+    "requested_prefix_bytes": 4194304,
+    "sha256": "c0b3231d7650203b6808281b2cce5cd445ead8d6e232d6811c0e7a82736f2850"
+  },
+  {
+    "name": "iot_Uploading_Attack.pcap.csv",
+    "source": "CSV/CSV/Uploading_Attack/Uploading_Attack.pcap.csv",
+    "url": "https://huggingface.co/datasets/bencorn/CIC-IoT-2023/resolve/dac6afc7c1f6242202abf6059932e4c4d166e662/CSV/CSV/Uploading_Attack/Uploading_Attack.pcap.csv",
+    "bytes": 260216,
+    "requested_prefix_bytes": 4194304,
+    "sha256": "ea5334870cfe3c8aef246fad916fb7988508520e8510d47e6c0f7c8ed78e4f41"
+  },
+  {
+    "name": "iot_VulnerabilityScan.pcap.csv",
+    "source": "CSV/CSV/VulnerabilityScan/VulnerabilityScan.pcap.csv",
+    "url": "https://huggingface.co/datasets/bencorn/CIC-IoT-2023/resolve/dac6afc7c1f6242202abf6059932e4c4d166e662/CSV/CSV/VulnerabilityScan/VulnerabilityScan.pcap.csv",
+    "bytes": 4194294,
+    "requested_prefix_bytes": 4194304,
+    "sha256": "13525954dbc57662a4b4b68e9a2ebf4398ed66ecabec96b07c14f0f11a4f8a3d"
+  },
+  {
+    "name": "iot_XSS.pcap.csv",
+    "source": "CSV/CSV/XSS/XSS.pcap.csv",
+    "url": "https://huggingface.co/datasets/bencorn/CIC-IoT-2023/resolve/dac6afc7c1f6242202abf6059932e4c4d166e662/CSV/CSV/XSS/XSS.pcap.csv",
+    "bytes": 796883,
+    "requested_prefix_bytes": 4194304,
+    "sha256": "696a998255347b2cdb595e2d539ebd5b5ceb2701fe03721cdbb3f4f360450dcb"
+  },
+  {
+    "name": "unsw_train.csv",
+    "source": "train.csv",
+    "url": "https://huggingface.co/datasets/Mireu-Lab/UNSW-NB15/resolve/3eb02c4a0a29866b7abcb5ef77c45cf4fcc8f6b0/train.csv",
+    "bytes": 15380800,
+    "requested_prefix_bytes": 0,
+    "sha256": "734fe6642edf758f7c94d7d9149426b49d202fe8e7bf0bef47392489c3c0a559"
+  },
+  {
+    "name": "unsw_test.csv",
+    "source": "test.csv",
+    "url": "https://huggingface.co/datasets/Mireu-Lab/UNSW-NB15/resolve/3eb02c4a0a29866b7abcb5ef77c45cf4fcc8f6b0/test.csv",
+    "bytes": 32293018,
+    "requested_prefix_bytes": 0,
+    "sha256": "bec7dd5ec88dc2a0ccc7a07879d338395ed7421750f675fd0339e07dfe0648fa"
+  }
+]

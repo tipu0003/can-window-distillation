@@ -1,39 +1,56 @@
-# Window composition and multi-view distillation for vehicle intrusion detection
+# Adaptive distillation for intrusion detection across network flows and vehicle traffic
 
-Research software accompanying the CICIoV2024 CAN study by Asha Sohal, Vipin Kumar Verma, Rupesh Kumar Tipu, Vandna Batra and Neha Garg. The official dataset is available at https://www.unb.ca/cic/datasets/iov-dataset-2024.html. The release includes derived scores and row references. Obtain the six decimal source files to repeat training.
+Research software and measurements for the study by Asha Sohal, Vipin Kumar Verma, Rupesh Kumar Tipu, Vandna Batra and Neha Garg. Version 3.0.0 covers CICIoV2024, CICIoT2023, UNSW-NB15 and the HCRL Car-Hacking Dataset. Dataset providers retain the source traffic.
 
-## Reproduce tables and figures using the recorded scores
+## Contents
 
-Use Python 3.12 with the versions in requirements.txt. From the repository root run:
+The Git repository contains executable code, data manifests, numerical summaries, analysis figures, software versions and per-file archive checksums. The complete Distillation_Research_v3.zip release asset also contains the following.
 
-    python analyse_scores.py evidence
-    python render_results.py evidence figures
+- The evidence directory records the source file and source row or contiguous block for every observation. Native HCRL fields include per-frame flags and timestamps and the derived event boundaries.
+- The runs directory contains the teacher, fixed and adaptive states, per-window score vectors, epoch losses, training times, controller logs, measured transport plans and routing weights. The controller matrix columns are epoch, batch, training-window ID, five weights and five cosines, in score, transport, graph, moment and ordering order.
+- Component, compact-model, forecasting and adaptation experiments retain their own model states and score vectors. Every score vector follows the corresponding windows.csv order. Natural episode handling and rare-event placements are documented in the separate event tables.
+- The workstation evidence contains per-call FP32 timings, allocator peaks, operator events, cross-device score checks and telemetry from the measured desktop only. Raw traces distinguish host and device work.
+- The summaries directory contains the numerical tables and independent verification of the primary macro-F1, AUROC, average precision and threshold on every teacher and student fit. The supplied scores allow reconstruction of entire precision–recall curves.
 
-The score analysis and figures do not require PyTorch. In evidence/window_scores.npz, each model array contains one row per seed (2026 through 2035) and one column per windows.csv row. The identifier control has one vector. The stream array has 4,000 columns. structural_scores.npz contains the compact students and route controls. diagnostic_scores.npz contains clean and degraded scores, including the reconstruction-error baseline. Degraded-input decisions use thresholds from clean calibration. The detector raises an alert above the 251st smallest of 256 benign calibration scores. Macro-F1 weights both classes equally. Average precision uses the non-interpolated definition.
+## Reproduce with saved observations
 
-Zero-based row indices exclude the header. Each mixed window uses the named benign source row and the first k rows of the scenario segment at the listed positions. Each condition combines 320 scenario windows with 512 benign windows. Conditions reuse backgrounds and scenario segments. The 4,000-window stream uses part of the same held-out file region.
+Extract the complete GitHub release asset into an empty directory. Its root contains scripts, runs, sources, summaries and evidence. Install the packages recorded in requirements.txt in a Python 3.12 environment.
 
-## Refit the models
+    python scripts/verify_and_report.py
+    python scripts/figures.py summaries figures
 
-Training uses CPU float32, deterministic algorithms and one PyTorch thread per worker. The study ran up to five workers on an i7-14700 workstation. To run from a fresh checkout:
+The archive includes both identifier-control vectors. No source traffic download is required to reconstruct the reported tables or figures.
 
-    python fetch_data.py
-    python prepare.py
-    python run.py --phase main --workers 5
-    python run.py --phase rest --workers 5
-    python meta_run.py --workers 4
-    python additional.py
-    python controls.py
-    python pack_scores.py
-    python structural_export.py
-    python diagnostics.py
-    python analyse_scores.py evidence_export
-    python render_results.py evidence_export figures
+## Acquire and refit
 
-The observations directory holds fitted states, scores and training logs. Completed trial markers support resuming identical runs. Use an empty output directory if inputs or settings change. The auxiliary batch-weighted model in run.py uses constant compatibility. The controller in meta_run.py computes per-window gradient compatibility. The meta_fixed condition uses equal weights. Small and small_fixed use 2,510 parameters. Teacher route ablations disable one route during training and evaluation.
+Run these commands from the project root. The training data selection uses benign labels. The numerical model inputs exclude every label, source filename and row ID.
 
-## Contents and provenance
+    python scripts/fetch_can.py
+    python scripts/acquire.py network
+    python scripts/acquire.py hcrl
+    python scripts/design.py can
+    python scripts/design.py iot
+    python scripts/design.py unsw
+    python scripts/hcrl_design.py
+    python scripts/learn.py can iot unsw hcrl --workers 8 --epochs 20
+    python scripts/native_baselines.py can unsw iot hcrl
+    python scripts/interventions.py --workers 7
+    python scripts/transfer.py
+    python scripts/diagnose.py
+    python scripts/score_orientation.py
+    python scripts/profile_workstation.py
+    python scripts/verify_and_report.py
+    python scripts/figures.py summaries figures
 
-The evidence directory contains row manifests, per-window scores, seed metrics, channel-loss results, per-window controller observations and training traces. training_records.zip contains fit logs and state dictionaries for the analysed variants. source_manifest.json gives SHA-256 hashes of the uncompressed traffic files and Git blob identifiers for the mirror. The six source CSVs remain with the providers.
+Use an empty runs directory for fresh fits. Completed trial markers permit resuming identical configurations. One PyTorch CPU thread handles each fit. Independent seeds may run concurrently. Profiling waits for the other study fits and diagnostics to finish. Device timings and sensor support depend on the machine.
 
-SHA256SUMS.txt covers the release payload. The software and derived outputs retain CC BY 4.0. The network blocks derive from the implementation archived at https://doi.org/10.5281/zenodo.22005949 by Rupesh Kumar Tipu (catalogued as “Ruesh, Kumar Tipu”). The version-specific archive for these experiments is https://doi.org/10.5281/zenodo.25246690.
+## Sources
+
+CICIoV2024 source records have uncompressed SHA-256 and source Git blob digests in sources/ciciov.json. The CICIoT2023 input comes from a fixed revision of the 39-field capture tables. The materialized prefix size and hash for each file appear in sources/network.json. The original UNSW-NB15 partitions are assigned by the provider's documented counts of 175,341 and 82,332. The HCRL source is the archive linked by the dataset authors. Its digest and the digests of the extracted recordings are in evidence/hcrl/design.json.
+
+- CICIoV2024: https://www.unb.ca/cic/datasets/iov-dataset-2024.html
+- CICIoT2023: https://www.unb.ca/cic/datasets/iotdataset-2023.html
+- UNSW-NB15: https://research.unsw.edu.au/projects/unsw-nb15-dataset
+- HCRL vehicle recordings: https://ocslab.hksecurity.net/Datasets/car-hacking-dataset
+
+The network blocks and certain loss routines derive from the authors' earlier CC BY 4.0 implementation at https://doi.org/10.5281/zenodo.22005949. The version 3.0.0 partitions, fitted predictions, controller optimization, diagnostics and figures belong to the four-dataset study. The software and derived outputs retain CC BY 4.0. Cite the source publications and observe each provider's terms when obtaining traffic data.

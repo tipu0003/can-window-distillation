@@ -1,0 +1,85 @@
+{
+  "domain": "hcrl",
+  "length": 64,
+  "features": [
+    "ID",
+    "DATA_0",
+    "DATA_1",
+    "DATA_2",
+    "DATA_3",
+    "DATA_4",
+    "DATA_5",
+    "DATA_6",
+    "DATA_7"
+  ],
+  "source_index": [
+    "normal_run_data/normal_run_data.txt",
+    "DoS_dataset.csv",
+    "Fuzzy_dataset.csv",
+    "gear_dataset.csv",
+    "RPM_dataset.csv"
+  ],
+  "files": {
+    "normal_run_data/normal_run_data.txt": {
+      "rows": 988872,
+      "sha256": "efbbafbf8e965c0d2f75eb97f1d118d0ae1c4b9f3077a6c4c000a26eb5be97ea"
+    },
+    "DoS_dataset.csv": {
+      "rows": 3665771,
+      "sha256": "09bf3136647b1d846d13c374f26208f06ffeba18369093fc57c8076fc56b795e"
+    },
+    "Fuzzy_dataset.csv": {
+      "rows": 3838860,
+      "sha256": "a0e78dff6365a1ad3d314973f1ac5879b57f9b80c40eb07b1e3bbe4aeddaecfe"
+    },
+    "gear_dataset.csv": {
+      "rows": 4443142,
+      "sha256": "b4eba43605fff337117ff30e13c33f63b56eec3b00927c8bccb31192df3bee23"
+    },
+    "RPM_dataset.csv": {
+      "rows": 4621702,
+      "sha256": "6718c6cb0a5fe6bdf0e966a680f1d6d7d79c063d603254d6118c16aaeb74974d"
+    }
+  },
+  "train_file": "normal_run_data/normal_run_data.txt",
+  "meta_file": "normal_run_data/normal_run_data.txt",
+  "cal_file": "normal_run_data/normal_run_data.txt",
+  "benign_file": "normal_run_data/normal_run_data.txt",
+  "counts": {
+    "train": 384,
+    "meta": 128,
+    "cal": 256,
+    "benign": 512
+  },
+  "median": [
+    704.0,
+    20.0,
+    40.0,
+    0.0,
+    20.0,
+    10.0,
+    32.0,
+    3.0,
+    8.0
+  ],
+  "scale": [
+    541.0,
+    157.0,
+    106.0,
+    96.0,
+    128.0,
+    105.0,
+    126.0,
+    17.0,
+    97.0
+  ],
+  "archive_sha256": "c47c139142e83965fc74e416d76eee76dc8de48b3d6c6b639e44b663484c8de9",
+  "scenario_counts": {
+    "DoS_dataset.csv": 4096,
+    "Fuzzy_dataset.csv": 4096,
+    "gear_dataset.csv": 4096,
+    "RPM_dataset.csv": 4096
+  },
+  "segment_length": 32768,
+  "source_url": "https://www.dropbox.com/scl/fo/9rwsf9pclhvv9xxloojom/AF7JeRW893grZkigkulkAHk?rlkey=3h6zamu3kc262lrnipu5qden8&st=3g52q9hd&dl=1"
+}

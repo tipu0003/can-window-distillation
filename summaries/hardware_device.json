@@ -1,0 +1,13 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "threads": 1,
+  "cores": 20,
+  "logical": 28,
+  "ram": 68390989824,
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "background_cpu_pct": 6.8,
+  "gpu": "NVIDIA RTX A1000",
+  "nvidia_smi": "name, driver_version, memory.total [MiB], power.limit [W], pstate, clocks.current.sm [MHz]\nNVIDIA RTX A1000, 582.16, 8188 MiB, 50.00 W, P8, 210 MHz\n"
+}
