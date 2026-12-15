@@ -1,0 +1,7 @@
+Model,CPU med.,CPU P95,GPU med.,GPU P95,GPU rate
+Routed teacher,5.85,6.91,20.99,25.64,"1,447"
+Adaptive student,5.43,6.44,21.68,27.51,"1,455"
+Compact student,5.34,6.85,21.15,25.45,"1,497"
+Causal convolution,0.61,0.75,2.93,3.57,"36,099"
+Gated recurrent unit,2.03,2.79,0.48,0.84,"51,122"
+Causal attention,0.92,1.22,1.82,2.67,"16,221"

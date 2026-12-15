@@ -1,0 +1,4 @@
+Network,Hidden width,State sizes,Conv. dilations,Graph operation
+Routed teacher,64,"24, 24","1, 2, 4","8 nodes, top 3 per row"
+Student,24→32,"8, 12","1, 2",Auxiliary affinity head
+Compact student,10→12,"4, 6","1, 2",Auxiliary affinity head

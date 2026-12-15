@@ -1,0 +1,13 @@
+Condition,Pure macro-F1,Six-frame recall,Benign FPR
+Full adaptive student,0.399 ± 0.012,0.023 ± 0.015,0.014 ± 0.008
+Without score transfer,0.448 ± 0.069,0.038 ± 0.031,0.019 ± 0.007
+Without transport transfer,0.397 ± 0.014,0.026 ± 0.015,0.015 ± 0.006
+Without graph transfer,0.398 ± 0.011,0.023 ± 0.014,0.015 ± 0.008
+Without moment transfer,0.414 ± 0.030,0.034 ± 0.018,0.015 ± 0.010
+Without student ordering,0.398 ± 0.060,0.016 ± 0.011,0.014 ± 0.004
+Without either ordering loss,0.749 ± 0.194,0.169 ± 0.117,0.028 ± 0.015
+Compact adaptive student,0.447 ± 0.078,0.019 ± 0.006,0.017 ± 0.005
+Compact fixed student,0.438 ± 0.069,0.020 ± 0.007,0.017 ± 0.005
+Teacher without local branch,0.398 ± 0.030,0.012 ± 0.009,0.012 ± 0.006
+Teacher without recurrent branch,0.402 ± 0.038,0.017 ± 0.008,0.007 ± 0.003
+Teacher without graph branch,0.398 ± 0.026,0.016 ± 0.010,0.011 ± 0.006

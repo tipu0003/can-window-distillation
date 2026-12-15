@@ -1,0 +1,4 @@
+Quantity,Mean,Median,Stream range,Seed-mean range
+Detected events (of 4),0.175,0.00,0.00–1.00,0.00–0.33
+"False alerts (of 3,996)",52.775,60.50,13.00–96.00,13.00–95.92
+Alert precision (%),0.617,0.00,0.00–7.14,0.00–2.38

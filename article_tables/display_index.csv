@@ -1,0 +1,27 @@
+type,integrated_number,submission_number,identifier,title
+Figure,1,S1,cohorts,Benign source partitions and evaluation cohorts.
+Figure,2,S2,windows,Controlled record placement and native event time.
+Figure,3,1,architecture,Routed teacher and sequential student.
+Figure,4,S3,controller_design,Adaptive weighting during student training.
+Figure,5,S4,transfer_design,Source and target information in vehicle-to-vehicle transfer.
+Figure,6,S5,precision,Precision across recall levels on four primary test cohorts.
+Figure,7,S6,pairs,Paired effect of adaptive weighting.
+Figure,8,2,mixture,Window sensitivity as the number of scenario records increases.
+Figure,9,3,event_recovery,Time to the first alert on recorded vehicle events.
+Figure,10,S7,calibration,Calibration and alert burden at low prevalence.
+Figure,11,S8,weights,Learned weights and one measured transport plan.
+Figure,12,4,vehicle_transfer,Recall and benign false-positive rate across vehicle-transfer budgets.
+Figure,13,S9,readouts,Score ranking and threshold decisions from the same student.
+Figure,14,S10,runtime,Single-window latency and batched throughput on the workstation.
+Table,1,1,sources,Traffic sources and primary evaluation windows.
+Table,2,S13,architecture_table,Teacher and student sequence representations.
+Table,3,S14,protocol,Training and calibration budgets.
+Table,4,2,primary,Macro-F1 across the four primary cohorts.
+Table,5,3,paired,Ten-seed paired comparisons of adaptive and fixed weighting.
+Table,6,S15,scenarios,Adaptive-student recall by vehicle scenario and frame count.
+Table,7,S16,events,Detection by elapsed time among complete HCRL events.
+Table,8,S17,burden,"Alert burden in streams with four positive windows among 4,000."
+Table,9,4,components,Component and capacity interventions on CICIoV2024.
+Table,10,S18,adaptation,Paired changes across vehicle-transfer stages.
+Table,11,S19,payload,Paired effects of payload-channel loss on the adaptive student.
+Table,12,S20,runtime_table,CPU and GPU measurements at matched FP32 precision.

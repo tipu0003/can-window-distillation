@@ -1,0 +1,8 @@
+Operation,Observations or updates,Fixed setting
+Model fitting,384 benign windows,"20 epochs, 12 batches of 32"
+Controller validation,128 benign windows,32 per virtual update
+Score calibration,256 benign windows,251st order statistic at α=0.025
+Paired replication,10 seeds,2026–2035
+Teacher and student,240 updates per fit,"AdamW, norm limit 1"
+Adaptive weighting,192 of 240 updates,Equal weights in epochs 1–4
+Transfer adapter,64 updates per budget,"4, 19, 38, 96 or 384 windows"
